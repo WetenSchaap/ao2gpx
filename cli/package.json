@@ -1,0 +1,14 @@
+{
+  "name": "ao2gpx",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "ao2gpx": "./ao2gpx.mjs"
+  },
+  "dependencies": {
+    "@turf/turf": "^6.5.0",
+    "atlas-obscura-api": "^4.2",
+    "world-countries": "^5.1",
+    "xml2js": "*"
+  }
+}
